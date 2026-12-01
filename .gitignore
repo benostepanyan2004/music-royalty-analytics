@@ -10,3 +10,6 @@ __pycache__/
 
 # Private working notes
 CLAUDE.md
+
+# Power BI dashboard file (only screenshots are published)
+*.pbix
